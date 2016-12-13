@@ -171,8 +171,6 @@ With our table-maker instance in hand, we can create our columns.
     table.timestamps() # created_at TIMESTAMP, updated_at TIMESTAMP,
 ```
 
-## Column constraints
-
 #### .rawColumn(query)
 
 
@@ -181,8 +179,9 @@ With our table-maker instance in hand, we can create our columns.
     table.rawColumn("CREATE TABLE users (...)") # CREATE TABLE users (...)
 ```
 
-#### .check(column, operator, value)
+## Column constraints
 
+#### .check(column, operator, value)
 
 ```python
 """ .check({COLUMN NAME}, {OPERATOR}, {VALUE}) """
