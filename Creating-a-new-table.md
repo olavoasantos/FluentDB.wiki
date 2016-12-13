@@ -26,6 +26,8 @@ First we need to create the table structure. To do that, we should instantiate t
 
 With our table-maker instance in hand, we can create our columns.
 
+## Creating columns
+
 #### .increments(name)
 
 
@@ -169,6 +171,8 @@ With our table-maker instance in hand, we can create our columns.
     table.timestamps() # created_at TIMESTAMP, updated_at TIMESTAMP,
 ```
 
+## Column constraints
+
 #### .rawColumn(query)
 
 
@@ -241,13 +245,16 @@ from lib.Fluenttable.core import FluentDB
 if __name__ == "__main__":
     # Instantiates FluentDB class and initiates the database driver 
     DB = FluentDB()
+    # Instantiate the table-maker
     table = DB.newTable()
     
+    # Create columns
     table.increments('id')
     table.timestamps()
     table.string('email').unique()
     table.string('password')
     
+    # Execute command
     DB.create(table) # !!!TODO!!!
     
 ```
