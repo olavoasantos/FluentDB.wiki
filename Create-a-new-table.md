@@ -17,11 +17,11 @@ Now that we have instantiated and initialized the database driver, we can start 
 ### Creating table structure
 First we need to create the table structure. To do that, we should instantiate the table-maker:
 
-#### .make('table')
+#### .newTable()
 !!!TODO!!!
 
 ```python
-    table = DB.makeTable()
+    table = DB.newTable()
 ```
 
 With our table-maker instance in hand, we can create our columns.
@@ -241,7 +241,7 @@ from lib.Fluenttable.core import FluentDB
 if __name__ == "__main__":
     # Instantiates FluentDB class and initiates the database driver 
     DB = FluentDB()
-    table = DB.makeTable()
+    table = DB.newTable()
     
     table.increments('id')
     table.timestamps()
