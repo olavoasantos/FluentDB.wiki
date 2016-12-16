@@ -1,6 +1,3 @@
-### FluentDB
-# Fetching Data
-
 Lets say we have a `users` table with some entries, as follows:
 
 | id  | created_at  | updated_at  | email  | password  |
