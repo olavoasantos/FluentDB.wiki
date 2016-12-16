@@ -62,7 +62,7 @@ if __name__ == '__main__':
     DB = FluentDB()
     data = {
         'email': '',
-        'password': hashlib.sha256('john@example.com'.encode('utf-8')).hexdigest()
+        'password': hashlib.sha256('password123'.encode('utf-8')).hexdigest()
     }
     DB.table('users').insert(data)
 
