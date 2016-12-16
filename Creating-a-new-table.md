@@ -1,6 +1,3 @@
-### FluentDB
-# Creating Table
-
 #### Initializing module
 First we need to instantiate FluentDB: 
 ```python
