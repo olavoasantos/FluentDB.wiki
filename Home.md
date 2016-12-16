@@ -55,7 +55,7 @@ if __name__ == '__main__':
     # # 1. From UserModel
     User = UserModel()
     User.email = 'john@example.com'
-    User.password = User.hash('password123')
+    User.password = 'password123'
     User.save()
 
     # # 2. From FluentDB
