@@ -12,6 +12,7 @@ This is an attempt to make database management with Python more fluid and intuit
 
 #### Dependencies
 These packages are required for FluentDB to work:
+
 1. [Python 3.x](https://www.python.org/)
 2. [MySQL.connector](https://github.com/sanpingz/mysql-connector)
 
@@ -31,6 +32,7 @@ Have fun!
 
 #### Vendor scripts
 These packages are included out of the box. Check out the links for details on documentations:
+
 1. [Python Inflector](https://github.com/ixmatus/inflector)
 
 #### Example of use
