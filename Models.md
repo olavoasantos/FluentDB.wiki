@@ -1,6 +1,3 @@
-### FluentDB
-# Models
-
 ## Introduction
 As defined in the [MVC design pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller), the model directly manages the data, logic, and rules of the application. As such, each database table should have a corresponding "Model" which is used to interact with that table. Models allow you to use and manipulate your database data in a more readable way.
 
